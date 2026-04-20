@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[data-su-chat-root="true"],
+[data-su-chat-root="true"] * {
+  box-sizing: border-box;
+}
+
+[data-su-chat-root="true"] *,
+[data-su-chat-root="true"] ::before,
+[data-su-chat-root="true"] ::after {
+  border-style: solid;
+  border-width: 0;
+  border-color: var(--border-color, #e5e7eb);
+}
+
+[data-su-chat-root="true"] button,
+[data-su-chat-root="true"] input,
+[data-su-chat-root="true"] optgroup,
+[data-su-chat-root="true"] select,
+[data-su-chat-root="true"] textarea {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+[data-su-chat-root="true"] button,
+[data-su-chat-root="true"] [role="button"] {
+  cursor: pointer;
+}
+
+[data-su-chat-root="true"] button:disabled,
+[data-su-chat-root="true"] [role="button"]:disabled {
+  cursor: default;
+}
+
+[data-su-chat-root="true"] img,
+[data-su-chat-root="true"] svg,
+[data-su-chat-root="true"] video,
+[data-su-chat-root="true"] canvas,
+[data-su-chat-root="true"] audio,
+[data-su-chat-root="true"] iframe,
+[data-su-chat-root="true"] embed,
+[data-su-chat-root="true"] object {
+  display: block;
+  vertical-align: middle;
+}
+
+[data-su-chat-root="true"] img,
+[data-su-chat-root="true"] video {
+  max-width: 100%;
+  height: auto;
+}
+
+[data-su-chat-root="true"] h1,
+[data-su-chat-root="true"] h2,
+[data-su-chat-root="true"] h3,
+[data-su-chat-root="true"] h4,
+[data-su-chat-root="true"] h5,
+[data-su-chat-root="true"] h6 {
+  margin: 0.1rem 0;
+  padding: 0.1rem 0;
+}
+[data-su-chat-root="true"] p {
+  margin: 0.1rem 0;
+  padding: 0.1rem 0;
+}
+
+
+[data-su-chat-root="true"] {
+  --background: 0 0% 100%;
+  --foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 98%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 149.8 80.1% 37.5%;
+  --primary: 149.8 80.1% 37.5%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 100%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 47.4% 11.2%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 47.4% 11.2%;
+}

@@ -1,0 +1,107 @@
+.markdown-renderer {
+  @apply text-sm leading-7;
+}
+
+.markdown-renderer .streamdown-content {
+  @apply space-y-3 whitespace-normal;
+}
+
+.markdown-renderer [data-streamdown] {
+  @apply max-w-none break-words;
+}
+
+.markdown-renderer [data-streamdown^="heading-"] {
+  @apply font-semibold text-foreground;
+}
+
+.markdown-renderer [data-streamdown="heading-1"] {
+  @apply mt-4 mb-2 text-2xl;
+}
+
+.markdown-renderer [data-streamdown="heading-2"] {
+  @apply mt-4 mb-2 text-xl;
+}
+
+.markdown-renderer [data-streamdown="heading-3"] {
+  @apply mt-3 mb-2 text-lg;
+}
+
+.markdown-renderer [data-streamdown="heading-4"] {
+  @apply mt-3 mb-1 text-base;
+}
+
+.markdown-renderer [data-streamdown="heading-5"],
+.markdown-renderer [data-streamdown="heading-6"] {
+  @apply mt-2 mb-1 text-sm uppercase tracking-wide;
+}
+
+.markdown-renderer p {
+  @apply mb-3 leading-7;
+}
+
+.markdown-renderer ul,
+.markdown-renderer ol {
+  @apply my-2 space-y-1 pl-5;
+}
+
+.markdown-renderer li {
+  @apply leading-6;
+}
+
+.markdown-renderer a,
+.markdown-renderer [data-streamdown="link"] {
+  @apply font-medium text-primary underline-offset-4 transition-colors hover:text-primary/80 hover:underline;
+}
+
+.markdown-renderer blockquote {
+  @apply my-3 border-l-4 border-border pl-3 text-muted-foreground;
+}
+
+.markdown-renderer pre {
+  @apply my-3 overflow-x-auto rounded-md border border-border bg-muted/60 p-3 text-sm;
+}
+
+.markdown-renderer :not(pre) > code {
+  @apply rounded bg-muted/70 px-1.5 py-0.5 font-mono text-[13px] text-foreground;
+}
+
+.markdown-renderer table {
+  @apply my-3 w-full border border-border text-sm;
+}
+
+.markdown-renderer th {
+  @apply bg-muted/80 px-3 py-2 text-left font-semibold text-foreground;
+}
+
+.markdown-renderer td {
+  @apply px-3 py-2 align-top;
+}
+
+.markdown-renderer hr {
+  @apply my-4 border-border;
+}
+
+.markdown-renderer img {
+  @apply my-3 max-h-[360px] rounded-md border border-border bg-background;
+}
+
+.markdown-renderer input[type="checkbox"] {
+  @apply mr-2 h-4 w-4 rounded border-border text-primary focus:ring-primary;
+}
+
+.markdown-renderer .mermaid-diagram,
+.markdown-renderer [data-streamdown="mermaid-block"] {
+  @apply my-4 rounded-lg border border-border bg-background/60 p-3;
+}
+
+.markdown-renderer .katex-display {
+  @apply my-3 overflow-x-auto;
+}
+
+.markdown-renderer strong {
+  @apply font-semibold text-foreground;
+}
+
+.markdown-renderer em {
+  @apply italic;
+}

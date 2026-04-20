@@ -1,0 +1,52 @@
+{
+  "name": "searchunify-react-chatbot",
+  "version": "1.0.0",
+  "description": "SearchUnify Chatbot",
+  "private": true,
+  "scripts": {
+    "dev": "npm run build && python3 -m http.server 5174",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx src",
+    "format": "prettier --write .",
+    "dev:src": "vite"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.10.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.454.0",
+    "pdf-parse": "^1.1.3",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-icons": "^5.5.0",
+    "react-redux": "^9.2.0",
+    "react-scripts": "5.0.1",
+    "react-tooltip": "^5.30.0",
+    "reconnecting-websocket": "^4.4.0",
+    "tesseract.js": "^5.1.1",
+    "uuid": "^10.0.0"
+  },
+  "author": "SearchUnify Team (SSE)",
+  "license": "MIT",
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/preset-react": "^7.28.5",
+    "@tailwindcss/typography": "^0.5.19",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "vite": "^7.2.6"
+  }
+}
