@@ -87,3 +87,38 @@
   --popover: 0 0% 100%;
   --popover-foreground: 222.2 47.4% 11.2%;
 }
+
+aside > div{
+  display: none !important;
+}
+
+.text-xs.leading-relaxed {
+    box-shadow: none !important;
+    background: none !important;
+    color: black !important;
+}
+
+.su_user_input {
+  justify-content: flex-start !important;
+}
+
+.su_user_input .markdown-renderer p {
+  font-size: 18px !important;
+  font-weight: 500 !important;
+}
+
+.message-bubble-parent.flex.w-full.items-start.mt-2.justify-start .markdown-renderer p {
+  font-size: 16px !important;
+}
+
+.markdown-renderer a {
+  overflow-wrap: break-word;
+}
+
+.message-bubble-parent .max-w-\[85\%\] {
+    max-width: 100% !important;
+}
+
+.flex.min-h-0.flex-1.flex-col.overflow-y-auto.rounded-lg {
+  background: none!important;
+}

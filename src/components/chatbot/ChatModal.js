@@ -100,7 +100,7 @@ export const ChatModal = ({
           overflow: "hidden",
         }}
       >
-        <ChatHeader
+        {/* <ChatHeader
           brand={brand}
           theme={theme}
           text={text}
@@ -119,7 +119,7 @@ export const ChatModal = ({
           onToggleMode={onToggleMode}
           liveAgentActive={liveAgentActive}
           liveAgentSession={liveAgentSession}
-        />
+        /> */}
         {(toast || liveAgentActive) && (
           <div className="px-4 pt-2 pb-1 space-y-2 text-xs">
             {toast && (

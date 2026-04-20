@@ -170,7 +170,7 @@ export const MessageBubble = memo(
       <div
         className={cn(
           "message-bubble-parent flex w-full items-start mt-2",
-          isUser ? "justify-end" : "justify-start",
+          isUser ? "justify-end su_user_input" : "justify-start",
         )}
         style={{ gap: "var(--message-spacing)" }}
       >

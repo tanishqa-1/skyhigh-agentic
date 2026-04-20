@@ -14,6 +14,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { useWebSocket } from "../hooks/useWebSocket";
 import { useLiveAgentStream } from "../live-agent";
 import { ChatLauncherButton } from "./chatbot/ChatLauncherButton";
+import { ChatDisplay } from "./ChatDisplay";
 import { useChatAttachments } from "../hooks/useChatAttachments";
 import { useChatScroll } from "../hooks/useChatScroll";
 import { useIncomingMessages } from "../hooks/useIncomingMessages";
@@ -1469,23 +1470,20 @@ export const SearchUnifyChatbot = forwardRef(
         />
 
         {open ? (
-          <Suspense fallback={null}>
-            <ChatModal
-              open={open}
+          <div
+            className="su-chatbot"
+            style={{
+              ...cssVariables,
+              fontFamily: "var(--font-family)",
+              fontSize: "var(--font-size)",
+              fontWeight: "var(--font-weight)",
+              lineHeight: "var(--line-height)",
+            }}
+          >
+            <ChatDisplay
               brand={brand}
               theme={theme}
               text={text}
-              statusMeta={statusMeta}
-              handleModalClick={handleModalClick}
-              onClose={() => dispatch(setOpen(false))}
-              clearChat={clearChat}
-              filters={filters}
-              selectedFilters={selectedFilters}
-              onSelectFilters={(next) => dispatch(setSelectedFilters(next))}
-              isSearchMode={isSearchMode}
-              onToggleMode={handleToggleMode}
-              config={config}
-              handleSearchEmpty={handleSearchEmpty}
               messages={messages}
               behavior={behavior}
               typing={typing}
@@ -1500,14 +1498,6 @@ export const SearchUnifyChatbot = forwardRef(
               input={input}
               onInputChange={setInput}
               onSend={sendMessage}
-              voiceEnabled={open}
-              voiceStatus={voiceStatus}
-              voiceError={voiceError}
-              voiceMuted={voiceMuted}
-              onToggleVoiceMute={handleToggleVoiceMute}
-              pushToTalkActive={voicePushToTalkActive}
-              onPushToTalkStart={handlePushToTalkStart}
-              onPushToTalkEnd={handlePushToTalkEnd}
               pendingFiles={pendingFiles}
               pendingImages={pendingImages}
               processingFiles={processingFiles}
@@ -1515,39 +1505,19 @@ export const SearchUnifyChatbot = forwardRef(
               removePendingImage={removePendingImage}
               attachFiles={attachFiles}
               attachImages={attachImages}
-              connectionStatus={connectionStatus}
-              isMock={isMock || config.isOffline}
-              searchReloadKey={searchReloadKey}
               showConversationFeedback={showConversationFeedback}
               conversationFeedback={conversationFeedback}
               conversationFeedbackPending={conversationFeedbackPending}
               conversationFeedbackError={conversationFeedbackError}
               onConversationFeedback={handleConversationFeedback}
-              liveAgentActive={liveAgentSession.active}
-              liveAgentSession={liveAgentSession}
-              toast={toast}
-              onCloseToast={() => setToast("")}
-              onEndLiveAgent={handleEndLiveAgent}
+              voiceEnabled={open}
+              voiceStatus={voiceStatus}
+              voiceError={voiceError}
+              pushToTalkActive={voicePushToTalkActive}
+              onPushToTalkStart={handlePushToTalkStart}
+              onPushToTalkEnd={handlePushToTalkEnd}
             />
-          </Suspense>
-        ) : null}
-        {open ? (
-          // <Suspense fallback={null}>
-          //   <GPTRealtimePanel
-          //     enabled={open}
-          //     hideUI
-          //     muted={voiceMuted}
-          //     onStatusChange={handleVoiceStatusChange}
-          //     onAssistantTranscript={handleVoiceAssistantTranscript}
-          //     onAssistantTranscriptDelta={handleVoiceAssistantDelta}
-          //     onAssistantTranscriptDone={handleVoiceAssistantDone}
-          //     onUserTranscript={handleVoiceUserTranscript}
-          //     onError={handleVoiceError}
-          //     pushToTalkActive={voicePushToTalkActive}
-          //     config={config}
-          //   />
-          // </Suspense>
-          <></>
+          </div>
         ) : null}
       </div>
     );
